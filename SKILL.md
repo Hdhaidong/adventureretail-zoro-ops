@@ -62,3 +62,8 @@ metadata:
 - **数据纪律**：每条事实带来源 + 核验日期；查不到写「无清单可核对」；UNVERIFIED 显式，禁止当结论。
 - **口径纪律**：不宣称「已上线」；不承诺入驻/过审/流量；报价类字段 ⬜ 禁报价。
 - **写边界**：只写工作区 markdown 物料文件。
+
+## 数据抓取（2026-12-15）
+
+- 链接清单：`data/links.zoro.csv`（candidate，需人工核实）；抓取脚本：`scripts/fetch-links.ps1`（公开页 → snapshots + status.csv；低频/无登录）。
+- 规则：raw HTML 仅来源材料；事实必须带 URL + 抓取日期；robots/条款人工确认；不绕反爬、不登录、不持凭据。

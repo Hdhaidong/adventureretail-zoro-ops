@@ -1,0 +1,5 @@
+id,label,url,use,status,note
+zoro-home,Zoro 首页,https://www.zoro.com/,公共页,candidate,需人工核实（2026-12-15 生成）
+zoro-search,Zoro 搜索（模板）,https://www.zoro.com/search?q={keyword},关键词/竞品/价格,candidate,需人工核实（2026-12-15 生成）
+zoro-sell,Zoro 供应商/销售合作,https://www.zoro.com/sell-with-zoro,入驻/供应商,candidate,需人工核实（2026-12-15 生成）
+zoro-help,Zoro 帮助,https://www.zoro.com/help,规则/退货,candidate,需人工核实（2026-12-15 生成）

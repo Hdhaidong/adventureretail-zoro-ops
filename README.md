@@ -34,3 +34,8 @@
 半自动（不注册/不进后台/不投放/不持凭据，后台操作写人工执行清单）；数据纪律（来源+核验日期+UNVERIFIED 显式）；不宣称已上线；不承诺过审/流量；⬜ 禁报价；写边界仅工作区 markdown。
 
 **公开发布 · 可自行下载 · 未签名（无代码签名证书）**
+
+## 数据抓取（2026-12-15）
+
+- 链接清单：`data/links.zoro.csv`（candidate，需人工核实）
+- 抓取：`powershell -ExecutionPolicy Bypass -File scripts\fetch-links.ps1 -Keyword "xxx"` → `data\snapshots\<日期>\` + `status.csv`（公开页、低频、无登录、无凭据）
