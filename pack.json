@@ -1,0 +1,17 @@
+{
+  "id": "zoro-ops",
+  "name": "Zoro 运营官",
+  "version": "1.0.0",
+  "updatedAt": "2026-12-15T12:00:00.000Z",
+  "description": "Zoro 运营官（Zoro · 完整运营 21 模块）",
+  "entries": [
+    {
+      "id": "skill",
+      "title": "Zoro 运营官",
+      "file": "SKILL.md",
+      "tags": [
+        "zoro-ops"
+      ]
+    }
+  ]
+}
